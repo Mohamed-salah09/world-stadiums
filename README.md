@@ -77,9 +77,9 @@ All colors are variables at the top of `style.css`:
 
 ```css
 :root {
-    --pitch: #0b6b3a;
-    --gold: #f2b705;
-    --night: #0f1a14;
+    --black: #111111;
+    --orange: #ff7a00;
+    --pink: #ff4fa3;
 }
 ```
 

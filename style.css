@@ -4,14 +4,16 @@
 
 /* 1. Colors and sizes live here, so changing the theme = editing this block */
 :root {
-    --pitch: #0b6b3a;
-    --pitch-dark: #064a28;
-    --night: #0f1a14;
-    --gold: #f2b705;
-    --paper: #f5f7f4;
+    --black: #111111;
+    --black-soft: #1c1c1c;
+    --orange: #ff7a00;
+    --orange-deep: #b34700;   /* darker orange: readable as text on light backgrounds */
+    --pink: #ff4fa3;
+    --pink-deep: #b3105f;     /* darker pink: readable as text on light backgrounds */
+    --paper: #f6f4f2;
     --card: #ffffff;
-    --text: #1b2a22;
-    --muted: #5d6b63;
+    --text: #1d1d1d;
+    --muted: #666060;
     --radius: 14px;
     --shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
 }
@@ -36,7 +38,7 @@ img {
 }
 
 a {
-    color: var(--pitch);
+    color: var(--orange-deep);
 }
 
 /* 3. Header + navigation (sticky at the top of every page) */
@@ -50,8 +52,8 @@ a {
     justify-content: space-between;
     gap: 10px;
     padding: 12px 6%;
-    background: var(--night);
-    border-bottom: 3px solid var(--gold);
+    background: var(--black);
+    border-bottom: 3px solid var(--orange);
 }
 
 .brand {
@@ -72,16 +74,20 @@ a {
     display: block;
     padding: 8px 16px;
     border-radius: 999px;
-    color: #dfe9e3;
+    color: #e8e2dd;
     text-decoration: none;
     font-weight: 600;
     transition: background 0.2s, color 0.2s;
 }
 
-.site-header nav a:hover,
+.site-header nav a:hover {
+    background: var(--pink);
+    color: var(--black);
+}
+
 .site-header nav a.active {
-    background: var(--gold);
-    color: var(--night);
+    background: var(--orange);
+    color: var(--black);
 }
 
 /* 4. Hero banner (big image + title) */
@@ -89,7 +95,7 @@ a {
     position: relative;
     height: 380px;
     overflow: hidden;
-    background: var(--pitch-dark);
+    background: var(--black);
 }
 
 .hero img {
@@ -136,8 +142,8 @@ a {
 
 .container h2 {
     margin: 28px 0 10px;
-    color: var(--pitch-dark);
-    border-left: 5px solid var(--gold);
+    color: var(--black);
+    border-left: 5px solid var(--orange);
     padding-left: 12px;
 }
 
@@ -175,7 +181,9 @@ a {
     border-radius: var(--radius);
     padding: 14px 16px;
     box-shadow: var(--shadow);
-    border-top: 4px solid var(--pitch);
+    border-top: 4px solid var(--orange);
+    border-image: linear-gradient(to right, var(--orange), var(--pink)) 1;
+    border-radius: 0;
 }
 
 .fact span {
@@ -207,7 +215,10 @@ iframe {
 
 /* 7. Home page */
 .intro {
-    background: linear-gradient(135deg, var(--pitch-dark), var(--pitch));
+    background:
+        radial-gradient(circle at 85% 20%, rgba(255, 79, 163, 0.35), transparent 45%),
+        radial-gradient(circle at 10% 90%, rgba(255, 122, 0, 0.35), transparent 50%),
+        var(--black);
     color: #fff;
     text-align: center;
     padding: 60px 6%;
@@ -230,17 +241,18 @@ iframe {
     padding: 12px 26px;
     border: 0;
     border-radius: 999px;
-    background: var(--gold);
-    color: var(--night);
+    background: var(--orange);
+    color: var(--black);
     font-weight: 700;
     font-size: 1rem;
     text-decoration: none;
     cursor: pointer;
-    transition: transform 0.2s;
+    transition: transform 0.2s, background 0.2s;
 }
 
 .button:hover {
     transform: translateY(-2px);
+    background: var(--pink);
 }
 
 .banner {
@@ -268,7 +280,7 @@ iframe {
 
 .card:hover {
     transform: translateY(-6px);
-    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 12px 28px rgba(255, 79, 163, 0.28);
 }
 
 .card img {
@@ -286,8 +298,8 @@ iframe {
 
 .tag {
     align-self: flex-start;
-    background: #e3f1e8;
-    color: var(--pitch-dark);
+    background: #ffe3f0;
+    color: var(--pink-deep);
     padding: 2px 10px;
     border-radius: 999px;
     font-size: 0.8rem;
@@ -345,12 +357,12 @@ iframe {
 .quiz-box select:focus,
 .quiz-box textarea:focus {
     outline: none;
-    border-color: var(--pitch);
+    border-color: var(--orange);
 }
 
 .quiz-box input[type="radio"] {
     margin-right: 8px;
-    accent-color: var(--pitch);
+    accent-color: var(--pink);
 }
 
 details {
@@ -363,7 +375,7 @@ details {
 details summary {
     cursor: pointer;
     font-weight: 700;
-    color: var(--pitch-dark);
+    color: var(--orange-deep);
 }
 
 details ol {
@@ -374,8 +386,8 @@ details ol {
 .site-footer {
     text-align: center;
     padding: 24px;
-    background: var(--night);
-    color: #9fb0a6;
+    background: var(--black);
+    color: #b8aeb0;
     margin-top: 30px;
 }
 
