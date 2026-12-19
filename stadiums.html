@@ -7,60 +7,86 @@
     <meta name="author" content="Mohamed Salah">
     <meta name="description" content="This is a website about stadiums around the world">
     <title>Stadiums</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-
-    <header>
-        <h1>STADIUMS AROUND THE WORLD</h1>
-        <p>Explore the stadium you like</p>
-
+    <header class="site-header">
+        <a class="brand" href="index.html">&#9917; WORLD STADIUMS</a>
         <nav>
             <ul>
                 <li><a href="index.html">Home</a></li>
-                <li><a href="stadiums.html">Stadiums</a></li>
+                <li><a href="stadiums.html" class="active">Stadiums</a></li>
                 <li><a href="quiz.html">Quiz</a></li>
-
             </ul>
         </nav>
     </header>
 
-    <main>
+    <section class="intro">
+        <h1>STADIUMS AROUND THE WORLD</h1>
+        <p>Explore the stadium you like</p>
+    </section>
 
-        <section>
-            <h2>Anfield Stadium</h2>
-            <p>Home stadium of Liverpool FC in England.</p>
-            <a href="Anfield.html">Read More</a>
-            <hr>
-            <img src="pics/anfield.webp" height="400" width="600" alt="">
-        </section>
-
-        <section>
-            <h2>Camp Nou</h2>
-            <p>One of the largest football stadiums in Europe.</p>
-            <a href="camp-nou.html">Read More</a>
-            <hr>
-            <img src="pics/2dd8a6a7991710b795358ede547ccf9d.jpg" height="240" width="400" alt="Camp Nou">
-        </section>
-
-        <section>
-            <h2>Old Trafford</h2>
-            <p>Home stadium of Manchester United FC.</p>
-            <a href="old-trafford.html">Read More</a>
-            <hr>
-            <img src="pics/pexels-mylokaye-16902034.jpg" height="240" width="400" alt="Old Trafford">
-        </section>
-
-        <section>
-            <h2>Santiago Bernabéu Stadium</h2>
-            <p>Home of Real Madrid.</p>
-            <a href="sentiago.html">Read More</a>
-            <hr>
-            <img src="pics/OIP.webp" height="240" width="400" alt="Bernabeu Stadium">
-        </section>
+    <main class="container">
+        <div class="grid">
+            <article class="card">
+                <img src="pics/anfield.webp" alt="Anfield">
+                <div class="card-body">
+                    <span class="tag">England</span>
+                    <h2>Anfield</h2>
+                    <p>Home stadium of Liverpool FC, famous for its Kop stand and the song You'll Never Walk Alone.</p>
+                    <a class="button" href="anfield.html">Read more</a>
+                </div>
+            </article>
+            <article class="card">
+                <img src="pics/2dd8a6a7991710b795358ede547ccf9d.jpg" alt="Camp Nou">
+                <div class="card-body">
+                    <span class="tag">Spain</span>
+                    <h2>Camp Nou</h2>
+                    <p>One of the largest football stadiums in Europe, home of FC Barcelona.</p>
+                    <a class="button" href="camp-nou.html">Read more</a>
+                </div>
+            </article>
+            <article class="card">
+                <img src="pics/pexels-mylokaye-16902034.jpg" alt="Old Trafford">
+                <div class="card-body">
+                    <span class="tag">England</span>
+                    <h2>Old Trafford</h2>
+                    <p>Home stadium of Manchester United, nicknamed the Theatre of Dreams.</p>
+                    <a class="button" href="old-trafford.html">Read more</a>
+                </div>
+            </article>
+            <article class="card">
+                <img src="pics/OIP.webp" alt="Santiago Bernabéu">
+                <div class="card-body">
+                    <span class="tag">Spain</span>
+                    <h2>Santiago Bernabéu</h2>
+                    <p>Home of Real Madrid and host of several European Cup finals.</p>
+                    <a class="button" href="santiago-bernabeu.html">Read more</a>
+                </div>
+            </article>
+            <article class="card">
+                <img src="pics/cairo.jpg" alt="Cairo International Stadium">
+                <div class="card-body">
+                    <span class="tag">Egypt</span>
+                    <h2>Cairo International Stadium</h2>
+                    <p>The biggest stadium in Egypt, home of the national team and the Cairo derby.</p>
+                    <a class="button" href="cairo-international-stadium.html">Read more</a>
+                </div>
+            </article>
+            <article class="card">
+                <img src="pics/tottenham-stadium.jpg" alt="Tottenham Hotspur Stadium" style="object-position: center 15%;">
+                <div class="card-body">
+                    <span class="tag">England</span>
+                    <h2>Tottenham Hotspur Stadium</h2>
+                    <p>A modern London stadium with a retractable grass pitch.</p>
+                    <a class="button" href="tottenham-hotspur-stadium.html">Read more</a>
+                </div>
+            </article>
+        </div>
     </main>
 
-    <footer>
+    <footer class="site-footer">
         <p>&copy; 2026 World Stadiums</p>
     </footer>
 
