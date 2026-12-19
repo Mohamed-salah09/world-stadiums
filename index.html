@@ -3,39 +3,47 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewpoint" content="width=device-width , initial-scale=1.0">
-    <meta name="Author" content="Mohamed Salah">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Mohamed Salah">
     <meta name="description" content="This is a website about the stadiums around the world">
     <title>World stadiums</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <header>
-        <h1>WORLD STADIUMS</h1>
-        <P>This is <strong>World stadiums</strong> website, welcome</P>
-
+    <header class="site-header">
+        <a class="brand" href="index.html">&#9917; WORLD STADIUMS</a>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="stadiums.html">Stadiums</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+            </ul>
+        </nav>
     </header>
-    <article>
-        <h2> About the website </h2>
+
+    <section class="intro">
+        <h1>WORLD STADIUMS</h1>
+        <p>This is the <strong>World Stadiums</strong> website, welcome!</p>
+        <a class="button" href="stadiums.html">Explore the stadiums</a>
+    </section>
+
+    <main class="container">
+        <h2>About the website</h2>
         <p>
-            World Stadiums is a website dedicated to exploring famous stadiums from around the world. The website provides information about different stadiums, including their location, capacity, history, and the teams that play in them. Users can navigate through
-            individual stadium pages to learn interesting facts and view images of each stadium. The website also includes a quiz section where visitors can test their knowledge about world-famous stadiums and a favorite stadium section where they can
-            choose the stadium they like the most. The purpose of this project is to help sports fans discover and learn about some of the most iconic stadiums around the globe while demonstrating the use of HTML in building a multi-page website.
+            World Stadiums is a website dedicated to exploring famous stadiums from around the world. It gives information about
+            different stadiums, including their location, capacity, history and the teams that play in them. You can open each
+            stadium page to read interesting facts, see photos, and learn the story of the song its fans sing.
         </p>
-    </article>
+        <p>
+            There is also a quiz section where you can test your knowledge about world-famous stadiums. The purpose of this project is
+            to help sports fans discover some of the most iconic stadiums around the globe, while demonstrating how to build a
+            multi-page website with HTML and CSS.
+        </p>
+        <img class="banner" src="pics/Gemini_Generated_Image_gj5ds8gj5ds8gj5d.png" alt="Explore stadiums around the world">
+    </main>
 
-    <nav>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="stadiums.html">Stadiums</a></li>
-            <li><a href="quiz.html">Quiz</a></li>
-
-        </ul>
-    </nav>
-
-    <img src="pics/Gemini_Generated_Image_gj5ds8gj5ds8gj5d.png" alt="" />
-
-    <footer>
+    <footer class="site-footer">
         <p>&copy; 2026 World Stadiums</p>
     </footer>
 
