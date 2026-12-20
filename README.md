@@ -19,6 +19,7 @@
 - **The story of each stadium's famous song**, with an audio player or Spotify embed
 - **Quick-facts cards** at the top of every stadium page
 - **Football quiz** with a "show the answers" box
+- **Dark, Spotify-style design** where each club page uses its own crest colors
 - **Responsive design** that works on desktop and mobile
 - Built with **pure HTML and CSS**, with no frameworks and no JavaScript
 
@@ -69,19 +70,35 @@ world-stadiums/
 
 1. Copy any stadium page, for example `anfield.html`, and edit the text, facts and image.
 2. Put the photo in `pics/`.
-3. Add a new `<article class="card">` block in `stadiums.html`.
+3. Add a new `<article class="card theme-yourclub">` block in `stadiums.html`.
+4. Add a `theme-yourclub` block in `style.css` (see below) and put the same class on the new page's `<body>`.
 
-## 🎨 Change the colors
+## 🎨 Themes and colors
 
-All colors are variables at the top of `style.css`:
+The site uses a dark, Spotify-inspired design. The default accent is green, and each
+club page wears its own colors through a theme class on `<body>` (and on its card in
+`stadiums.html`):
+
+| Page | Theme class | Colors |
+|---|---|---|
+| Anfield | `theme-liverpool` | Red |
+| Camp Nou | `theme-barcelona` | Garnet and blue |
+| Old Trafford | `theme-man-utd` | Red and gold |
+| Santiago Bernabéu | `theme-real-madrid` | Gold and white |
+| Cairo International Stadium | `theme-al-ahly` | Al Ahly red |
+| Tottenham Hotspur Stadium | `theme-spurs` | Navy and white |
+
+A theme only sets a few variables in `style.css`:
 
 ```css
-:root {
-    --black: #111111;
-    --orange: #ff7a00;
-    --pink: #ff4fa3;
+.theme-liverpool {
+    --accent: #ff3347;              /* buttons, links, highlights */
+    --accent-2: #ffffff;            /* second color of the gradients */
+    --glow: rgba(200, 16, 46, 0.55); /* tint behind the banner */
 }
 ```
+
+The base colors (`--bg`, `--surface`, `--text`, ...) are in `:root` at the top of the file.
 
 ## 👤 Author
 
